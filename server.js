@@ -343,8 +343,8 @@ const HTML = `<!DOCTYPE html>
       <section class="card">
         <h2>Pump &amp; Valve Control</h2>
         <div class="controls">
-          <button class="btn primary" data-action="pump"  data-value="on">Start Pump</button>
-          <button class="btn danger"  data-action="pump"  data-value="off">Stop Pump</button>
+          <button class="btn primary" data-action="pump"  data-value="on">Stop Pump</button>
+          <button class="btn danger"  data-action="pump"  data-value="off">Start Pump</button>
           <button class="btn" data-action="mode"  data-value="auto">Automatic Mode</button>
           <button class="btn" data-action="mode"  data-value="manual">Manual Mode</button>
           <button class="btn" data-action="valve" data-value="open">Open Valve</button>
